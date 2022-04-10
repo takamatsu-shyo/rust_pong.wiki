@@ -3,8 +3,11 @@
 Error checking, formatting etc...
 https://github.com/rust-lang/rust.vim
 
-## rodio; sound
+## sound
+### rodio
 For `  No package 'alsa' found`
 ```
 apt install libasound2-dev
 ```
+### wav files from
+https://www.wavsource.com
