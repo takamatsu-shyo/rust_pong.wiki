@@ -3,7 +3,7 @@
 Error checking, formatting etc...
 https://github.com/rust-lang/rust.vim
 
-## sound
+## Sound
 ### rodio
 For `  No package 'alsa' found`
 ```
